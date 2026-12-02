@@ -11,7 +11,7 @@ Sequenciador web de baixo acid com geração de padrões, síntese em tempo real
 ## Instalação e execução
 
 ```sh
-git clone https://github.com/zqovark/squeltch-2.git
+git clone https://github.com/nee-to/squeltch-2.git
 cd squeltch-2
 ```
 
